@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATASTREAM // JANE DOE - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div id="status-line">DATASTREAM // ONLINE // READY FOR INTERFACE</div>
+
+    <header id="hero" class="hero-section">
+        <div class="container">
+            <h1 class="glitch" data-text="JANE DOE">JANE DOE</h1>
+            <h2 class="subtitle">// SYSTEMS ARCHITECT & DATA SCIENTIST</h2>
+            
+            <p class="tagline">Analyzing complex data structures, engineering robust systems, and building secure cyber architectures.</p>
+            
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-explore">_EXPLORE_ <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn btn-connect">_CONNECT_</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">// SKILLS // CORE_STACK</h2>
+                
+                <div class="skills-grid">
+                    <span class="skill-tag data-science">PYTHON (PANDAS, SCIKIT)</span>
+                    <span class="skill-tag security">CYBERSECURITY (PEN-TEST)</span>
+                    <span class="skill-tag db">SQL / NO-SQL (ELASTIC)</span>
+                    <span class="skill-tag db">TABLEAU / POWER BI</span>
+                    <span class="skill-tag devops">DOCKER / KUBERNETES</span>
+                    <span class="skill-tag security">THREAT MODELING</span>
+                    <span class="skill-tag devops">RUST / GO</span>
+                    <span class="skill-tag devops">CI/CD & AZURE DEVOPS</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">// PROJECTS // DATA_LOGS</h2>
+                
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <span class="project-id">[LOG_ENTRY 001]</span>
+                        <h3>ML-Driven Market Prediction</h3>
+                        <p>Developed an AI model for financial market trend prediction, achieving 94% accuracy with advanced time-series analysis.</p>
+                        <div class="project-meta">
+                            <span>#Python</span>
+                            <span>#ScikitLearn</span>
+                            <span>#TimeSeries</span>
+                        </div>
+                        <a href="#" class="btn-link">VIEW DATASTREAM »</a>
+                    </div>
+                    <div class="project-card">
+                        <span class="project-id">[LOG_ENTRY 002]</span>
+                        <h3>Automated Cloud Vulnerability Scanner</h3>
+                        <p>Engineered a robust scanning tool using Go and Docker for continuous security auditing across multi-cloud environments.</p>
+                        <div class="project-meta">
+                            <span>#GoLang</span>
+                            <span>#Docker</span>
+                            <span>#AWS</span>
+                        </div>
+                        <a href="#" class="btn-link">VIEW DATASTREAM »</a>
+                    </div>
+                    <div class="project-card">
+                        <span class="project-id">[LOG_ENTRY 003]</span>
+                        <h3>Real-Time Analytics Pipeline</h3>
+                        <p>Designed and implemented a Kafka-based data pipeline, processing 10k messages/second for live dashboard visualizations.</p>
+                        <div class="project-meta">
+                            <span>#Kafka</span>
+                            <span>#NoSQL</span>
+                            <span>#ElasticSearch</span>
+                        </div>
+                        <a href="#" class="btn-link">VIEW DATASTREAM »</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">// ABOUT_ME // SYSTEM_REPORT</h2>
+                <div class="log-content">
+                    <p class="log-entry">[INITIALIZED] Jane Doe: A dedicated technologist with 5+ years of expertise in data science, system architecture, and cybersecurity.</p>
+                    <p class="log-entry">[FOCUS_PROTOCOL] Specialized in designing robust, scalable, and intrusion-resistant software infrastructure for critical systems.</p>
+                    <p class="log-entry">[MISSION_OBJECTIVE] My core mission is to transform complex technical challenges into secure, elegant, and highly efficient solutions that drive innovation.</p>
+                </div>
+                <div class="stat-summary">
+                    <span>// 5+ YRS. EXP.</span>
+                    <span>// 15+ DEPLOYMENTS</span>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">// CONTACT // SECURE_COMMUNICATIONS_PROTOCOL</h2>
+                <p class="section-subtitle">READY TO INITIATE A NEW PROJECT? TRANSMIT YOUR INQUIRY.</p>
+                
+                <form id="secure-form" class="contact-form">
+                    <input type="text" name="fullName" placeholder="FULL NAME (REQUIRED)" required>
+                    <input type="email" name="email" placeholder="SECURE EMAIL ADDRESS (REQUIRED)" required>
+                    <input type="text" name="organization" placeholder="ORGANIZATION / COMPANY NAME">
+                    <select name="inquiryType" required>
+                        <option value="">SELECT INQUIRY TYPE...</option>
+                        <option value="project">NEW PROJECT INQUIRY</option>
+                        <option value="collaboration">COLLABORATION OPPORTUNITY</option>
+                        <option value="job">JOB / CAREER PROPOSAL</option>
+                        <option value="other">OTHER (PLEASE SPECIFY)</option>
+                    </select>
+                    <input type="text" name="subject" placeholder="SUBJECT OF INQUIRY">
+                    <textarea name="message" placeholder="MESSAGE PAYLOAD (REQUIRED)" rows="6" required></textarea>
+                    
+                    <label class="checkbox-container">
+                        <input type="checkbox" name="NDA" value="agreed">
+                        <span class="checkmark"></span>
+                        REQUEST NDA / CONFIDENTIALITY AGREEMENT
+                    </label>
+
+                    <button type="submit" class="btn btn-send-data">TRANSMIT_DATA >>></button>
+                    <div id="form-feedback" class="form-feedback"></div>
+                </form>
+
+                <div class="social-links">
+                    <a href="https://github.com/janedoe_cyber" target="_blank" class="social-link"><i class="fab fa-github"></i> GITHUB_REPO</a>
+                    <a href="https://linkedin.com/in/janedoe_cyber" target="_blank" class="social-link"><i class="fab fa-linkedin"></i> LINKEDIN_PROFILE</a>
+                    <a href="mailto:jane.doe@example.com" class="social-link"><i class="fas fa-envelope"></i> DIRECT_EMAIL</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>DATASTREAM // SYSTEM_FOOTER // ALL_RIGHTS_RESERVED // 2025</p>
+        </div>
+    </footer>
+
+    <script src="datastream-script.js"></script>
+</body>
+</html>
